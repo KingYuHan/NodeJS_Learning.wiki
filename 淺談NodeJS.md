@@ -16,7 +16,7 @@ Blocking vs Non-Blocking
 
   3.Do something else 
 
-一定先讀檔讀完，接著才能輸出內容，不能讀到一半就印出內容
+一定先讀檔讀完，接著才能輸出內容，不能讀到一半就印出內容，也不能跑去做其他事
 
 * Non-Blocking example:
 
@@ -26,7 +26,7 @@ Blocking vs Non-Blocking
 
   Do something else
 
-讀檔，此時先將這個任務擱置(等待讀完)，先去做別的事情，當讀檔完則跳回來進行內容輸出
+讀檔，此時先將這個request放進queue裡(等待讀完)，先去做別的事情，當讀檔完則跳回來進行內容輸出
 
 所以這正是所謂 Callback， 一個Event Trigger的概念
 
