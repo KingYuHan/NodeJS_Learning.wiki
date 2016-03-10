@@ -27,7 +27,6 @@ Blocking vs Non-Blocking
   Do something else
 
 讀檔，此時先將這個request放進queue裡(等待讀完)，先去做別的事情，當讀檔完則跳回來進行內容輸出
-
 所以這正是所謂 Callback， 一個Event Trigger的概念
 
 然而看似平行化處理，但事實上NodeJS是個single-thread server
